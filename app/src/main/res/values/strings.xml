@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Weather Consensus</string>
+    <string name="search_placeholder">Введите город (например, Москва)...</string>
+    <string name="consensus_title">Самая точная погода (Консенсус)</string>
+    <string name="sources_title">Данные по разным сайтам</string>
+    <string name="retry">Повторить</string>
+</resources>
